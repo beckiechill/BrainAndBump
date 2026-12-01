@@ -106,10 +106,10 @@
         <h3>${s.question}</h3>
         <p class="panel-answer">${s.answer}</p>
       </div>
+      <div class="panel-video">${videoBlock(s)}</div>
       <div class="panel-body">
-        <div class="panel-video">${videoBlock(s)}</div>
-        <div class="panel-info">
-          <ul class="points">${s.points.map((p) => `<li>${p}</li>`).join("")}</ul>
+        <ul class="points">${s.points.map((p) => `<li>${p}</li>`).join("")}</ul>
+        <div class="panel-graph">
           ${uCurve(s)}
           <p class="panel-source">Based on: ${s.source}</p>
         </div>
