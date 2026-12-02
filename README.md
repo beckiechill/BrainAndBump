@@ -14,8 +14,8 @@
 
 ```
 index.html        → the page layout (sections)
-css/style.css     → colours and design (colours are at the top)
-js/content.js     → ALL the text, questions, video links, thumbnails, sources  ← edit this one most
+css/style.css     → colours and design 
+js/content.js     → All the text, questions, video links, thumbnails, sources 
 js/main.js        → timeline and character logic
 images/           → Mia (3 versions), the brain, the 3 video thumbnails
 videos/           → the 3 clips (.mp4)
